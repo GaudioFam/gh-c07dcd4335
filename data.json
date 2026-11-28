@@ -1,14 +1,14 @@
 {
   "DATE_ISO": "2026-11-28",
   "DATE": "Saturday, November 28",
-  "UPDATED": "Updated Sat Nov 28, 4:45 AM MT",
-  "FUN_NOTE": "🦃 Leftover turkey sandwiches for everyone!",
+  "UPDATED": "Updated Sat Nov 28, 12:51 PM MT",
+  "FUN_NOTE": "\ud83e\udd83 Leftover turkey sandwiches for everyone!",
   "WEATHER": {
-    "high": "45°",
-    "low": "32°",
+    "high": "45\u00b0",
+    "low": "32\u00b0",
     "sky": "Cloudy, rain ending by afternoon",
     "precip": "~89% chance, ends in the afternoon",
-    "wind": "WNW 10–20 mph",
+    "wind": "WNW 10\u201320 mph",
     "dress": "Carmella: rain jacket, boots & warm layers\nGenevieve: warm footie & blanket on carrier"
   },
   "DAY_START": 8,
@@ -52,6 +52,10 @@
     {
       "lead": "Sun",
       "title": "Church in Park City, 9:30 AM"
+    },
+    {
+      "lead": "Mon",
+      "title": "Babysitter interview: Olivia, 3:30 PM at home"
     }
   ],
   "GUESTS": []
