@@ -1,14 +1,14 @@
 {
   "DATE_ISO": "2026-11-29",
   "DATE": "Sunday, November 29",
-  "UPDATED": "Updated Sun Nov 29, 4:50 AM MT",
-  "FUN_NOTE": "🐶 Charlie & Asher vote for a cozy Sunday nap!",
+  "UPDATED": "Updated Sun Nov 29, 1:06 PM MT",
+  "FUN_NOTE": "\ud83d\udc36 Charlie & Asher vote for a cozy Sunday nap!",
   "WEATHER": {
-    "high": "55°",
-    "low": "33°",
+    "high": "55\u00b0",
+    "low": "33\u00b0",
     "sky": "Mostly cloudy, dry",
     "precip": "~2% chance, dry day",
-    "wind": "W 5–15 mph",
+    "wind": "W 5\u201315 mph",
     "dress": "Carmella: warm coat, hat & cozy layers\nGenevieve: warm footie, hat & blanket"
   },
   "DAY_START": 8,
@@ -58,6 +58,11 @@
       "lead": "Soon",
       "title": "Steve's office organization",
       "detail": "Added Nov 15."
+    },
+    {
+      "lead": "Soon",
+      "title": "Reupholster the bedroom ottoman",
+      "detail": "Waiting on Zion Upholstery's quote."
     }
   ],
   "COMING_UP": [
