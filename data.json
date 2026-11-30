@@ -1,23 +1,43 @@
 {
-  "DATE_ISO": "2026-11-29",
-  "DATE": "Sunday, November 29",
-  "UPDATED": "Updated Sun Nov 29, 1:06 PM MT",
-  "FUN_NOTE": "\ud83d\udc36 Charlie & Asher vote for a cozy Sunday nap!",
+  "DATE_ISO": "2026-11-30",
+  "DATE": "Monday, November 30",
+  "UPDATED": "Updated Mon Nov 30, 4:45 AM MT",
+  "FUN_NOTE": "🐾 Mella & the pups say: it's a snuggle-up Monday!",
   "WEATHER": {
-    "high": "55\u00b0",
-    "low": "33\u00b0",
-    "sky": "Mostly cloudy, dry",
-    "precip": "~2% chance, dry day",
-    "wind": "W 5\u201315 mph",
-    "dress": "Carmella: warm coat, hat & cozy layers\nGenevieve: warm footie, hat & blanket"
+    "high": "48°",
+    "low": "40°",
+    "sky": "Overcast, light AM drizzle",
+    "precip": "Up to ~45% early AM, dry by noon",
+    "wind": "S/NW 2–10 mph",
+    "dress": "Carmella: warm coat, hat, mittens & rain boots\nGenevieve: warm footie, hat & blanket; cover for rain"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 9.5,
-      "end": 11,
-      "title": "Church in Park City"
+      "start": 8,
+      "end": 8.25,
+      "title": "Steve busy (work)"
+    },
+    {
+      "start": 9,
+      "end": 9.5,
+      "title": "Steve busy (work)"
+    },
+    {
+      "start": 10.5,
+      "end": 10.75,
+      "title": "Steve busy (work)"
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "title": "Steve busy (work)"
+    },
+    {
+      "start": 15.5,
+      "end": 16.5,
+      "title": "Babysitter interview: Olivia"
     }
   ],
   "CHECKLISTS": [
@@ -28,18 +48,7 @@
         "Steve: 10,000 steps",
         "Steve: Pulsetto 2x",
         "Feed sourdough",
-        "Take the meats out for Alejandra"
-      ]
-    },
-    {
-      "title": "Church: leave at 9:00 AM",
-      "items": [
-        "Carmella sits on the potty",
-        "Car snacks",
-        "Change of clothes for both girls",
-        "Genevieve's carrier",
-        "A blanket",
-        "Warmer clothes (colder in Park City)"
+        "Take the trash out (pickup Tuesday)"
       ]
     }
   ],
@@ -47,7 +56,7 @@
     {
       "lead": "Soon",
       "title": "Find a new babysitter",
-      "detail": "Olivia interview Mon 3:30 PM; revisit Kiera in January."
+      "detail": "Interview today 3:30 PM at home; revisit Kiera in January."
     },
     {
       "lead": "Soon",
@@ -58,17 +67,12 @@
       "lead": "Soon",
       "title": "Steve's office organization",
       "detail": "Added Nov 15."
-    },
-    {
-      "lead": "Soon",
-      "title": "Reupholster the bedroom ottoman",
-      "detail": "Waiting on Zion Upholstery's quote."
     }
   ],
   "COMING_UP": [
     {
-      "lead": "Mon",
-      "title": "Babysitter interview: Olivia, 3:30 PM at home"
+      "lead": "Tue",
+      "title": "Carmella with Gaga, 3:00–5:00 PM"
     }
   ],
   "GUESTS": []
