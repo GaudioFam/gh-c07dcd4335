@@ -1,38 +1,38 @@
 {
-  "DATE_ISO": "2026-12-01",
-  "DATE": "Tuesday, December 1",
-  "UPDATED": "Updated Tue Dec 1, 8:35 AM MT",
-  "FUN_NOTE": "🎄 Hello December! The pups are ready for Christmas!",
+  "DATE_ISO": "2026-12-02",
+  "DATE": "Wednesday, December 2",
+  "UPDATED": "Updated Wed Dec 2, 10:30 AM MT",
+  "FUN_NOTE": "🐾 Charlie & Asher voted: Wednesday is nap day!",
   "WEATHER": {
-    "high": "57°",
-    "low": "42°",
-    "sky": "Overcast, light rain early AM",
-    "precip": "Light rain early AM, dry by 10",
-    "wind": "S 3–10 mph",
-    "dress": "Carmella: coat, hat & mittens for the chilly morning\nGenevieve: warm footie & hat; lighter layer by noon"
+    "high": "52°",
+    "low": "37°",
+    "sky": "Mostly cloudy",
+    "precip": "No rain expected",
+    "wind": "Calm",
+    "dress": "Carmella: coat, hat & mittens\nGenevieve: warm layers, hat & a light blanket on the carrier"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 9,
-      "end": 9.5,
-      "title": "Steve busy (work)"
+      "start": 10,
+      "end": 11,
+      "title": "Steve: haircut"
+    },
+    {
+      "start": 10.33,
+      "end": 12.33,
+      "title": "Bible study"
     },
     {
       "start": 11,
-      "end": 11.75,
-      "title": "Steve busy (work)"
+      "end": 12,
+      "title": "Genevieve: appointment"
     },
     {
-      "start": 11.83,
-      "end": 13.5,
+      "start": 13,
+      "end": 14,
       "title": "Steve busy (work)"
-    },
-    {
-      "start": 15,
-      "end": 17,
-      "title": "Carmella with Gaga"
     }
   ],
   "CHECKLISTS": [
@@ -41,7 +41,18 @@
       "items": [
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
-        "Steve: Pulsetto 2x"
+        "Steve: Pulsetto 2x",
+        "Laundry day"
+      ]
+    },
+    {
+      "title": "Out the door: Genevieve's appointment, 11:00 AM",
+      "items": [
+        "Carmella sits on the potty",
+        "Snacks for Carmella",
+        "Genevieve's carrier",
+        "Change of clothes for both girls",
+        "Coats and warm layers"
       ]
     }
   ],
@@ -64,12 +75,12 @@
   ],
   "COMING_UP": [
     {
-      "lead": "Wed",
-      "title": "Steve: haircut, 10:00 AM"
+      "lead": "Thu",
+      "title": "Cleaners (Flor & Maholi), 9:30 AM"
     },
     {
-      "lead": "Wed",
-      "title": "Genevieve: Dr. O'Mara, 11:00 AM"
+      "lead": "Thu",
+      "title": "Carmella ballet, 10:20 AM"
     }
   ],
   "GUESTS": []
