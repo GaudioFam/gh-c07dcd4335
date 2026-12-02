@@ -1,11 +1,11 @@
 {
   "DATE_ISO": "2026-12-02",
   "DATE": "Wednesday, December 2",
-  "UPDATED": "Updated Wed Dec 2, 1:22 PM MT",
-  "FUN_NOTE": "🐾 Charlie & Asher voted: Wednesday is nap day!",
+  "UPDATED": "Updated Wed Dec 2, 3:24 PM MT",
+  "FUN_NOTE": "\ud83d\udc3e Charlie & Asher voted: Wednesday is nap day!",
   "WEATHER": {
-    "high": "52°",
-    "low": "37°",
+    "high": "52\u00b0",
+    "low": "37\u00b0",
     "sky": "Mostly cloudy",
     "precip": "No rain expected",
     "wind": "Calm",
@@ -32,11 +32,6 @@
     {
       "start": 13,
       "end": 14,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 14.5,
-      "end": 15,
       "title": "Steve busy (work)"
     }
   ],
