@@ -1,37 +1,42 @@
 {
-  "DATE_ISO": "2026-12-02",
-  "DATE": "Wednesday, December 2",
-  "UPDATED": "Updated Wed Dec 2, 3:24 PM MT",
-  "FUN_NOTE": "\ud83d\udc3e Charlie & Asher voted: Wednesday is nap day!",
+  "DATE_ISO": "2026-12-03",
+  "DATE": "Thursday, December 3",
+  "UPDATED": "Updated Thu Dec 3, 4:50 AM MT",
+  "FUN_NOTE": "\ud83e\uddf8 Charlie & Asher report: zero squirrels, high alert",
   "WEATHER": {
     "high": "52\u00b0",
-    "low": "37\u00b0",
-    "sky": "Mostly cloudy",
-    "precip": "No rain expected",
-    "wind": "Calm",
-    "dress": "Carmella: coat, hat & mittens\nGenevieve: warm layers, hat & a light blanket on the carrier"
+    "low": "39\u00b0",
+    "sky": "Partly sunny, turning cloudy",
+    "precip": "Dry today; rain tonight",
+    "wind": "Light, S 5-10 mph",
+    "dress": "Carmella: coat, hat & mittens for the morning\nGenevieve: warm layers, hat & a blanket on the carrier"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 10,
-      "end": 11,
-      "title": "Steve: haircut"
+      "start": 9.5,
+      "end": 10,
+      "title": "Steve busy (work)"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "title": "Cleaners (Flor & Maholi)"
     },
     {
       "start": 10.33,
-      "end": 12.33,
-      "title": "Bible study"
+      "end": 11.33,
+      "title": "Carmella ballet"
     },
     {
-      "start": 11,
-      "end": 12,
-      "title": "Genevieve: appointment"
+      "start": 15,
+      "end": 15.25,
+      "title": "Steve busy (work)"
     },
     {
-      "start": 13,
-      "end": 14,
+      "start": 15.5,
+      "end": 16.25,
       "title": "Steve busy (work)"
     }
   ],
@@ -42,17 +47,20 @@
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
         "Steve: Pulsetto 2x",
-        "Laundry day"
+        "Strip the sheets",
+        "Set out the laundry",
+        "Pick up the toys"
       ]
     },
     {
-      "title": "Out the door: Genevieve's appointment, 11:00 AM",
+      "title": "Out the door: Ballet, 10:20 AM (leave 10:00)",
       "items": [
         "Carmella sits on the potty",
-        "Snacks for Carmella",
+        "Leotard, tights & slippers; hair up",
+        "Water and a snack",
         "Genevieve's carrier",
-        "Change of clothes for both girls",
-        "Coats and warm layers"
+        "Change of clothes for Carmella",
+        "Weather-appropriate clothes"
       ]
     }
   ],
@@ -76,15 +84,6 @@
       "title": "Wallpaper Carmella's bedroom"
     }
   ],
-  "COMING_UP": [
-    {
-      "lead": "Thu",
-      "title": "Cleaners (Flor & Maholi), 9:30 AM"
-    },
-    {
-      "lead": "Thu",
-      "title": "Carmella ballet, 10:20 AM"
-    }
-  ],
+  "COMING_UP": [],
   "GUESTS": []
 }
