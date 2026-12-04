@@ -1,7 +1,7 @@
 {
   "DATE_ISO": "2026-12-04",
   "DATE": "Friday, December 4",
-  "UPDATED": "Updated Fri Dec 4, 4:44 AM MT",
+  "UPDATED": "Updated Fri Dec 4, 9:17 AM MT",
   "FUN_NOTE": "🌧️ Charlie & Asher say: rain means extra couch time",
   "WEATHER": {
     "high": "46°",
@@ -27,11 +27,6 @@
     {
       "start": 10.5,
       "end": 11.5,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 14.5,
-      "end": 14.75,
       "title": "Steve busy (work)"
     }
   ],
