@@ -1,75 +1,106 @@
 {
-  "DATE_ISO": "2026-12-04",
-  "DATE": "Friday, December 4",
-  "UPDATED": "Updated Fri Dec 4, 11:23 AM MT",
-  "FUN_NOTE": "🌧️ Charlie & Asher say: rain means extra couch time",
-  "WEATHER": {
-    "high": "46°",
-    "low": "34°",
-    "sky": "Cloudy with rain",
-    "precip": "Rain likely (74%), about 0.2 in",
-    "wind": "Breezy, SSE 10-20 mph",
-    "dress": "Carmella: rain jacket, boots & warm layers\nGenevieve: warm layers & rain cover on the carrier"
+ "DATE_ISO": "2026-12-04",
+ "DATE": "Friday, December 4",
+ "UPDATED": "Updated Fri Dec 4, 11:23 AM MT",
+ "FUN_NOTE": "🌧️ Charlie & Asher say: rain means extra couch time",
+ "WEATHER": {
+  "high": "46°",
+  "low": "34°",
+  "sky": "Cloudy with rain",
+  "precip": "Rain likely (74%), about 0.2 in",
+  "wind": "Breezy, SSE 10-20 mph",
+  "dress": "Carmella: rain jacket, boots & warm layers\nGenevieve: warm layers & rain cover on the carrier"
+ },
+ "DAY_START": 8,
+ "DAY_END": 22,
+ "EVENTS": [
+  {
+   "start": 9.5,
+   "end": 10,
+   "title": "Steve busy (work)"
   },
-  "DAY_START": 8,
-  "DAY_END": 22,
-  "EVENTS": [
-    {
-      "start": 9.5,
-      "end": 10,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 10.5,
-      "end": 11.5,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 12,
-      "end": 12.5,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 16.5,
-      "end": 16.75,
-      "title": "Steve busy (work)"
-    }
+  {
+   "start": 10.5,
+   "end": 11.5,
+   "title": "Steve busy (work)"
+  },
+  {
+   "start": 12,
+   "end": 12.5,
+   "title": "Steve busy (work)"
+  },
+  {
+   "start": 16.5,
+   "end": 16.75,
+   "title": "Steve busy (work)"
+  }
+ ],
+ "CHECKLISTS": [
+  {
+   "title": "Today's chores",
+   "items": [
+    "Probiotics for Jordan & Steve",
+    "Steve: 10,000 steps",
+    "Steve: Pulsetto 2x",
+    "Place grocery order for Alejandra & weekend"
+   ]
+  }
+ ],
+ "TODOS": [
+  {
+   "lead": "Soon",
+   "title": "Find a new babysitter",
+   "detail": "Revisit Kiera in January."
+  },
+  {
+   "lead": "Soon",
+   "title": "Master bedroom closet clean out",
+   "detail": "Added Nov 15."
+  },
+  {
+   "lead": "Soon",
+   "title": "Paint master bath"
+  },
+  {
+   "lead": "Soon",
+   "title": "Wallpaper Carmella's bedroom"
+  },
+  {
+   "lead": "Soon",
+   "title": "Clean and cover outdoor furniture"
+  }
+ ],
+ "COMING_UP": [],
+ "GUESTS": [],
+ "RECIPE": {
+  "title": "Soft Gingerbread Cookies",
+  "note": "Makes about 24 · Dough chills 2 hours · Bake at 350°F",
+  "ingredients": [
+   "3 cups flour (+ 2 tbsp if sticky)",
+   "1 tbsp ground ginger",
+   "1½ tsp cinnamon",
+   "¼ tsp cloves",
+   "¼ tsp nutmeg",
+   "1 tsp baking soda",
+   "½ tsp salt",
+   "¾ cup butter (1½ sticks), softened",
+   "¾ cup dark brown sugar, packed",
+   "1 egg, room temp",
+   "½ cup molasses (unsulphured)",
+   "2 tsp vanilla",
+   "1 tsp grated fresh ginger (optional)"
   ],
-  "CHECKLISTS": [
-    {
-      "title": "Today's chores",
-      "items": [
-        "Probiotics for Jordan & Steve",
-        "Steve: 10,000 steps",
-        "Steve: Pulsetto 2x",
-        "Place grocery order for Alejandra & weekend"
-      ]
-    }
+  "steps": [
+   "Whisk flour, spices, baking soda and salt.",
+   "Beat butter and brown sugar 2 minutes until fluffy. Beat in egg, molasses, vanilla and fresh ginger.",
+   "Mix in dry ingredients on low just until dough forms.",
+   "Split in half, flatten into 2 discs, wrap, and chill at least 2 hours.",
+   "Heat oven to 350°F. Roll ¼ inch thick on a floured counter. Cut shapes.",
+   "Bake on parchment 8–10 minutes. Pull while centers look a little soft.",
+   "Cool 5 minutes on the pan, then move to a rack."
   ],
-  "TODOS": [
-    {
-      "lead": "Soon",
-      "title": "Find a new babysitter",
-      "detail": "Revisit Kiera in January."
-    },
-    {
-      "lead": "Soon",
-      "title": "Master bedroom closet clean out",
-      "detail": "Added Nov 15."
-    },
-    {
-      "lead": "Soon",
-      "title": "Paint master bath"
-    },
-    {
-      "lead": "Soon",
-      "title": "Wallpaper Carmella's bedroom"
-    },
-    {
-      "lead": "Soon",
-      "title": "Clean and cover outdoor furniture"
-    }
-  ],
-  "COMING_UP": [],
-  "GUESTS": []
+  "extras": [
+   "Icing: 2 cups powdered sugar + 3–4 tbsp milk + ½ tsp vanilla. Whisk until thick enough to pipe. Tint with gel coloring."
+  ]
+ }
 }
