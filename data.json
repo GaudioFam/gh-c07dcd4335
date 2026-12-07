@@ -1,71 +1,76 @@
 {
- "DATE_ISO": "2026-12-06",
- "DATE": "Sunday, December 6",
- "UPDATED": "Updated Sun Dec 6, 4:45 AM MT",
- "FUN_NOTE": "🧦 Cold toes? Wiggle them. Cozy socks win today!",
- "WEATHER": {
-  "high": "39°",
-  "low": "20°",
-  "sky": "Patchy fog, then sunny",
-  "precip": "None expected",
-  "wind": "Calm",
-  "dress": "Carmella: warm coat, hat, mittens & snow boots\nGenevieve: warm layers, hat & blanket (Park City is colder)"
- },
- "DAY_START": 8,
- "DAY_END": 22,
- "EVENTS": [
-  {
-   "start": 9.5,
-   "end": 11,
-   "title": "Church in Park City"
-  }
- ],
- "CHECKLISTS": [
-  {
-   "title": "Today's chores",
-   "items": [
-    "Probiotics for Jordan & Steve",
-    "Steve: 10,000 steps",
-    "Steve: Pulsetto 2x",
-    "Take the meats out for Alejandra (morning)"
-   ]
+  "DATE_ISO": "2026-12-06",
+  "DATE": "Sunday, December 6",
+  "UPDATED": "Updated Sun Dec 6, 7:22 PM MT",
+  "FUN_NOTE": "🧦 Cold toes? Wiggle them. Cozy socks win today!",
+  "WEATHER": {
+    "high": "39°",
+    "low": "20°",
+    "sky": "Patchy fog, then sunny",
+    "precip": "None expected",
+    "wind": "Calm",
+    "dress": "Carmella: warm coat, hat, mittens & snow boots\nGenevieve: warm layers, hat & blanket (Park City is colder)"
   },
-  {
-   "title": "Church in Park City, leave 9:00 AM",
-   "items": [
-    "Carmella sits on the potty",
-    "Car snacks",
-    "Change of clothes for both girls",
-    "Genevieve's carrier",
-    "A blanket",
-    "Warmer clothes (colder up there)"
-   ]
-  }
- ],
- "TODOS": [
-  {
-   "lead": "Soon",
-   "title": "Find a new babysitter",
-   "detail": "Revisit Kiera in January."
-  },
-  {
-   "lead": "Soon",
-   "title": "Master bedroom closet clean out",
-   "detail": "Added Nov 15."
-  },
-  {
-   "lead": "Soon",
-   "title": "Paint master bath"
-  },
-  {
-   "lead": "Soon",
-   "title": "Wallpaper Carmella's bedroom"
-  },
-  {
-   "lead": "Soon",
-   "title": "Clean and cover outdoor furniture"
-  }
- ],
- "COMING_UP": [],
- "GUESTS": []
+  "DAY_START": 8,
+  "DAY_END": 22,
+  "EVENTS": [
+    {
+      "start": 9.5,
+      "end": 11,
+      "title": "Church in Park City"
+    }
+  ],
+  "CHECKLISTS": [
+    {
+      "title": "Today's chores",
+      "items": [
+        "Probiotics for Jordan & Steve",
+        "Steve: 10,000 steps",
+        "Steve: Pulsetto 2x",
+        "Take the meats out for Alejandra (morning)"
+      ]
+    },
+    {
+      "title": "Church in Park City, leave 9:00 AM",
+      "items": [
+        "Carmella sits on the potty",
+        "Car snacks",
+        "Change of clothes for both girls",
+        "Genevieve's carrier",
+        "A blanket",
+        "Warmer clothes (colder up there)"
+      ]
+    }
+  ],
+  "TODOS": [
+    {
+      "lead": "Soon",
+      "title": "Find a new babysitter",
+      "detail": "Revisit Kiera in January."
+    },
+    {
+      "lead": "Soon",
+      "title": "Master bedroom closet clean out",
+      "detail": "Added Nov 15."
+    },
+    {
+      "lead": "Soon",
+      "title": "Paint master bath"
+    },
+    {
+      "lead": "Soon",
+      "title": "Wallpaper Carmella's bedroom"
+    },
+    {
+      "lead": "Soon",
+      "title": "Clean and cover outdoor furniture"
+    }
+  ],
+  "COMING_UP": [
+    {
+      "lead": "Wed",
+      "title": "Steve flies to Charlotte, 10:35 AM"
+    }
+  ],
+  "GUESTS": []
 }
