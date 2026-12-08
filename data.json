@@ -1,7 +1,7 @@
 {
   "DATE_ISO": "2026-12-08",
   "DATE": "Tuesday, December 8",
-  "UPDATED": "Updated Tue Dec 8, 1:00 PM MT",
+  "UPDATED": "Updated Tue Dec 8, 1:02 PM MT",
   "FUN_NOTE": "😂 What do you call a snowman in summer? A puddle!",
   "WEATHER": {
     "high": "37°",
@@ -46,11 +46,6 @@
     }
   ],
   "TODOS": [
-    {
-      "lead": "Soon",
-      "title": "Find a new babysitter",
-      "detail": "Revisit Kiera in January."
-    },
     {
       "lead": "Soon",
       "title": "Master bedroom closet clean out"
