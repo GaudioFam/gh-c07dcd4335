@@ -1,7 +1,7 @@
 {
   "DATE_ISO": "2026-12-08",
   "DATE": "Tuesday, December 8",
-  "UPDATED": "Updated Tue Dec 8, 1:02 PM MT",
+  "UPDATED": "Updated Tue Dec 8, 1:35 PM MT",
   "FUN_NOTE": "😂 What do you call a snowman in summer? A puddle!",
   "WEATHER": {
     "high": "37°",
@@ -28,11 +28,6 @@
       "start": 14,
       "end": 15,
       "title": "Steve busy (work)"
-    },
-    {
-      "start": 15,
-      "end": 17,
-      "title": "Carmella with Gaga"
     }
   ],
   "CHECKLISTS": [
@@ -69,6 +64,10 @@
     }
   ],
   "COMING_UP": [
+    {
+      "lead": "Wed",
+      "title": "Carmella with Gaga, 10–12"
+    },
     {
       "lead": "Wed",
       "title": "Steve flies to Charlotte, 10:35 AM"
