@@ -1,7 +1,7 @@
 {
   "DATE_ISO": "2026-12-08",
   "DATE": "Tuesday, December 8",
-  "UPDATED": "Updated Tue Dec 8, 4:45 AM MT",
+  "UPDATED": "1:00 PM",
   "FUN_NOTE": "😂 What do you call a snowman in summer? A puddle!",
   "WEATHER": {
     "high": "37°",
@@ -66,6 +66,11 @@
     {
       "lead": "Soon",
       "title": "Clean and cover outdoor furniture"
+    },
+    {
+      "lead": "Soon",
+      "title": "Research summer 2027 rental",
+      "detail": "San Clemente, Maine near Harpswell, Lake Michigan, or PNW coast."
     }
   ],
   "COMING_UP": [
