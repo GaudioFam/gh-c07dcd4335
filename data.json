@@ -1,38 +1,38 @@
 {
-  "DATE_ISO": "2026-12-07",
-  "DATE": "Monday, December 7",
-  "UPDATED": "Updated Mon Dec 7, 4:45 AM MT",
-  "FUN_NOTE": "🐶 Charlie & Asher vote for extra belly rubs today!",
+  "DATE_ISO": "2026-12-08",
+  "DATE": "Tuesday, December 8",
+  "UPDATED": "Updated Tue Dec 8, 4:45 AM MT",
+  "FUN_NOTE": "😂 What do you call a snowman in summer? A puddle!",
   "WEATHER": {
-    "high": "39°",
-    "low": "24°",
-    "sky": "Partly cloudy, then clear",
+    "high": "37°",
+    "low": "23°",
+    "sky": "Mostly sunny",
     "precip": "None expected",
-    "wind": "Light, 2-5 mph",
+    "wind": "Light, around 2 mph",
     "dress": "Carmella: warm coat, hat, mittens & snow boots\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
+      "start": 8,
+      "end": 8.25,
+      "title": "Steve busy (work)"
+    },
+    {
       "start": 9,
-      "end": 9.25,
+      "end": 13.5833,
       "title": "Steve busy (work)"
     },
     {
-      "start": 10,
-      "end": 10.25,
+      "start": 14,
+      "end": 15,
       "title": "Steve busy (work)"
     },
     {
-      "start": 11,
-      "end": 11.75,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 13.5,
-      "end": 13.75,
-      "title": "Steve busy (work)"
+      "start": 15,
+      "end": 17,
+      "title": "Carmella with Gaga"
     }
   ],
   "CHECKLISTS": [
@@ -41,8 +41,7 @@
       "items": [
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
-        "Steve: Pulsetto 2x",
-        "Take the trash out (pickup is Tuesday)"
+        "Steve: Pulsetto 2x"
       ]
     }
   ],
@@ -71,12 +70,12 @@
   ],
   "COMING_UP": [
     {
-      "lead": "Tue",
-      "title": "Carmella at Gaga's, 3:00-5:00 PM"
-    },
-    {
       "lead": "Wed",
       "title": "Steve flies to Charlotte, 10:35 AM"
+    },
+    {
+      "lead": "Fri",
+      "title": "Steve flies home, 3:34 PM"
     }
   ],
   "GUESTS": []
