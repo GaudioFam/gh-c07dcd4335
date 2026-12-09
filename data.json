@@ -1,11 +1,11 @@
 {
-  "DATE_ISO": "2026-12-08",
-  "DATE": "Tuesday, December 8",
-  "UPDATED": "Updated Tue Dec 8, 1:35 PM MT",
-  "FUN_NOTE": "😂 What do you call a snowman in summer? A puddle!",
+  "DATE_ISO": "2026-12-09",
+  "DATE": "Wednesday, December 9",
+  "UPDATED": "Updated Wed Dec 9, 4:40 AM MT",
+  "FUN_NOTE": "🐶 Charlie & Asher wish Steve safe travels to Charlotte!",
   "WEATHER": {
-    "high": "37°",
-    "low": "23°",
+    "high": "42°",
+    "low": "29°",
     "sky": "Mostly sunny",
     "precip": "None expected",
     "wind": "Light, around 2 mph",
@@ -15,19 +15,14 @@
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 8,
-      "end": 8.25,
-      "title": "Steve busy (work)"
+      "start": 10,
+      "end": 12,
+      "title": "Carmella with Gaga"
     },
     {
-      "start": 9,
-      "end": 13.5833,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 14,
-      "end": 15,
-      "title": "Steve busy (work)"
+      "start": 10.5833,
+      "end": 11.5833,
+      "title": "Steve flies to Charlotte, 10:35 AM"
     }
   ],
   "CHECKLISTS": [
@@ -36,7 +31,8 @@
       "items": [
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
-        "Steve: Pulsetto 2x"
+        "Steve: Pulsetto 2x",
+        "Laundry day"
       ]
     }
   ],
@@ -65,16 +61,20 @@
   ],
   "COMING_UP": [
     {
-      "lead": "Wed",
-      "title": "Carmella with Gaga, 10–12"
+      "lead": "Thu",
+      "title": "Cleaners (Flor & Maholi), 9:30 AM"
     },
     {
-      "lead": "Wed",
-      "title": "Steve flies to Charlotte, 10:35 AM"
+      "lead": "Thu",
+      "title": "Carmella ballet, 10:20 AM"
     },
     {
       "lead": "Fri",
       "title": "Steve flies home, 3:34 PM"
+    },
+    {
+      "lead": "Sat",
+      "title": "EO Holiday Party, 5:30 PM"
     }
   ],
   "GUESTS": []
