@@ -1,81 +1,37 @@
 {
-  "DATE_ISO": "2026-12-09",
-  "DATE": "Wednesday, December 9",
-  "UPDATED": "Updated Wed Dec 9, 4:40 AM MT",
-  "FUN_NOTE": "🐶 Charlie & Asher wish Steve safe travels to Charlotte!",
+  "DATE_ISO": "2026-12-10",
+  "DATE": "Thursday, December 10",
+  "UPDATED": "Updated Thu Dec 10, 4:45 AM MT",
+  "FUN_NOTE": "🐕 Asher says today's best trick is a nap in the sun!",
   "WEATHER": {
-    "high": "42°",
-    "low": "29°",
-    "sky": "Mostly sunny",
+    "high": "50°",
+    "low": "32°",
+    "sky": "Sunny",
     "precip": "None expected",
-    "wind": "Light, around 2 mph",
-    "dress": "Carmella: warm coat, hat, mittens & snow boots\nGenevieve: warm layers, hat & cozy blanket"
+    "wind": "Light, 2 to 8 mph",
+    "dress": "Carmella: warm coat, hat & mittens; light layers\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
-    {
-      "start": 10,
-      "end": 12,
-      "title": "Carmella with Gaga"
-    },
-    {
-      "start": 10.5833,
-      "end": 11.5833,
-      "title": "Steve flies to Charlotte, 10:35 AM"
-    }
+    {"start": 9.5, "end": 11.5, "title": "Cleaners (Flor & Maholi)"},
+    {"start": 10.3333, "end": 11.3333, "title": "Carmella ballet"}
   ],
   "CHECKLISTS": [
-    {
-      "title": "Today's chores",
-      "items": [
-        "Probiotics for Jordan & Steve",
-        "Steve: 10,000 steps",
-        "Steve: Pulsetto 2x",
-        "Laundry day"
-      ]
-    }
+    {"title": "Today's chores", "items": ["Probiotics for Jordan & Steve", "Steve: 10,000 steps", "Steve: Pulsetto 2x", "Strip the sheets", "Set out the laundry", "Pick up the toys"]},
+    {"title": "Ballet: out the door by 10:00", "items": ["Carmella sits on the potty", "Leotard, tights, slippers; hair up", "Water and a snack", "Genevieve's carrier", "Change of clothes for Carmella", "Warm coat, hat & mittens"]}
   ],
   "TODOS": [
-    {
-      "lead": "Soon",
-      "title": "Master bedroom closet clean out"
-    },
-    {
-      "lead": "Soon",
-      "title": "Paint master bath"
-    },
-    {
-      "lead": "Soon",
-      "title": "Wallpaper Carmella's bedroom"
-    },
-    {
-      "lead": "Soon",
-      "title": "Clean and cover outdoor furniture"
-    },
-    {
-      "lead": "Soon",
-      "title": "Research summer 2027 rental",
-      "detail": "San Clemente, Maine near Harpswell, Lake Michigan, or PNW coast."
-    }
+    {"lead": "Soon", "title": "Find a new babysitter"},
+    {"lead": "Soon", "title": "Master bedroom closet clean out"},
+    {"lead": "Soon", "title": "Paint master bath"},
+    {"lead": "Soon", "title": "Wallpaper Carmella's bedroom"},
+    {"lead": "Soon", "title": "Clean and cover outdoor furniture"},
+    {"lead": "Soon", "title": "Research summer 2027 rental", "detail": "San Clemente, Maine near Harpswell, Lake Michigan, or PNW coast."}
   ],
   "COMING_UP": [
-    {
-      "lead": "Thu",
-      "title": "Cleaners (Flor & Maholi), 9:30 AM"
-    },
-    {
-      "lead": "Thu",
-      "title": "Carmella ballet, 10:20 AM"
-    },
-    {
-      "lead": "Fri",
-      "title": "Steve flies home, 3:34 PM"
-    },
-    {
-      "lead": "Sat",
-      "title": "EO Holiday Party, 5:30 PM"
-    }
+    {"lead": "Fri", "title": "Steve flies home, 3:34 PM"},
+    {"lead": "Sat", "title": "EO Holiday Party, 5:30 PM"}
   ],
   "GUESTS": []
 }
