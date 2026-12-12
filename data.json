@@ -1,28 +1,28 @@
 {
-  "DATE_ISO": "2026-12-11",
-  "DATE": "Friday, December 11",
-  "UPDATED": "Updated Fri Dec 11, 4:50 AM MT",
-  "FUN_NOTE": "⛄ Charlie says snow means extra zoomies today!",
+  "DATE_ISO": "2026-12-12",
+  "DATE": "Saturday, December 12",
+  "UPDATED": "Updated Sat Dec 12, 4:50 AM MT",
+  "FUN_NOTE": "🎄 Asher is checking the tree for dropped treats!",
   "WEATHER": {
-    "high": "40°",
-    "low": "24°",
-    "sky": "Cloudy, snow by afternoon",
-    "precip": "Snow later, about 1 inch",
-    "wind": "Light, 3 to 9 mph",
+    "high": "32°",
+    "low": "25°",
+    "sky": "Cloudy, snow by evening",
+    "precip": "Light snow, about 1 inch",
+    "wind": "Light, 3 to 8 mph",
     "dress": "Carmella: snow boots, warm coat, hat & mittens\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 15.5667,
-      "end": 16.0667,
-      "title": "Steve flies home 3:34 PM"
+      "start": 9,
+      "end": 9.25,
+      "title": "Steve busy (work)"
     },
     {
-      "start": 20.1667,
-      "end": 20.6667,
-      "title": "Steve home"
+      "start": 17.5,
+      "end": 21.75,
+      "title": "EO Holiday Party"
     }
   ],
   "CHECKLISTS": [
@@ -31,12 +31,15 @@
       "items": [
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
-        "Steve: Pulsetto 2x",
-        "Place the grocery order"
+        "Steve: Pulsetto 2x"
       ]
     }
   ],
   "TODOS": [
+    {
+      "lead": "All day",
+      "title": "Grandma's Birthday"
+    },
     {
       "lead": "Soon",
       "title": "Find a new babysitter"
@@ -56,22 +59,8 @@
     {
       "lead": "Soon",
       "title": "Clean and cover outdoor furniture"
-    },
-    {
-      "lead": "Soon",
-      "title": "Research summer 2027 rental",
-      "detail": "San Clemente, Maine near Harpswell, Lake Michigan, or PNW coast."
     }
   ],
-  "COMING_UP": [
-    {
-      "lead": "Sat",
-      "title": "EO Holiday Party, 5:30 PM"
-    },
-    {
-      "lead": "Sat",
-      "title": "Grandma's Birthday"
-    }
-  ],
+  "COMING_UP": [],
   "GUESTS": []
 }
