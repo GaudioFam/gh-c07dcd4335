@@ -1,23 +1,38 @@
 {
-  "DATE_ISO": "2026-12-13",
-  "DATE": "Sunday, December 13",
-  "UPDATED": "Updated Sun Dec 13, 4:50 AM MT",
-  "FUN_NOTE": "🐶 Charlie: snowy day = extra cuddles, please!",
+  "DATE_ISO": "2026-12-14",
+  "DATE": "Monday, December 14",
+  "UPDATED": "Updated Mon Dec 14, 4:43 AM MT",
+  "FUN_NOTE": "🦌 Asher: spotted a reindeer. (It was a squirrel.)",
   "WEATHER": {
-    "high": "27°",
-    "low": "17°",
-    "sky": "Snow showers on and off",
+    "high": "33°",
+    "low": "20°",
+    "sky": "Light snow early, clearing later",
     "precip": "Light snow, about 1/2 inch",
-    "wind": "Light, 2 to 4 mph",
+    "wind": "Light, 2 to 6 mph",
     "dress": "Carmella: snow boots, warm coat, hat & mittens\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 9.5,
-      "end": 11,
-      "title": "Church (Park City)"
+      "start": 10,
+      "end": 10.75,
+      "title": "Steve busy (work)"
+    },
+    {
+      "start": 11,
+      "end": 12,
+      "title": "Steve busy (work)"
+    },
+    {
+      "start": 14,
+      "end": 17,
+      "title": "Olivia (sitter)"
+    },
+    {
+      "start": 15,
+      "end": 15.5,
+      "title": "Steve busy (work)"
     }
   ],
   "CHECKLISTS": [
@@ -27,18 +42,16 @@
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
         "Steve: Pulsetto 2x",
-        "Take the meats out for Alejandra"
+        "Take the trash out (pickup is Tuesday)"
       ]
     },
     {
-      "title": "Church in Park City, leave 9:00",
+      "title": "For Olivia: Carmella, 2 to 5 PM",
       "items": [
-        "Carmella sits on the potty",
-        "Car snacks",
-        "Change of clothes for both girls",
-        "Genevieve's carrier",
-        "A blanket",
-        "Warmer clothes, it's colder up there"
+        "Carmella's nap/quiet time as usual",
+        "Snacks and water for Carmella",
+        "Carmella potty reminders",
+        "Text Jordan with any questions"
       ]
     }
   ],
@@ -66,8 +79,12 @@
   ],
   "COMING_UP": [
     {
-      "lead": "Mon",
-      "title": "Olivia (sitter) 2:00 to 5:00 PM"
+      "lead": "Tue",
+      "title": "Carmella with Gaga, 3:00 to 5:00 PM"
+    },
+    {
+      "lead": "Thu",
+      "title": "Carmella's Ballet Showcase, 10:20 AM"
     }
   ],
   "GUESTS": []
