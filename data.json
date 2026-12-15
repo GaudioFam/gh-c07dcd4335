@@ -1,38 +1,33 @@
 {
-  "DATE_ISO": "2026-12-14",
-  "DATE": "Monday, December 14",
-  "UPDATED": "Updated Mon Dec 14, 7:24 PM MT",
-  "FUN_NOTE": "🦌 Asher: spotted a reindeer. (It was a squirrel.)",
+  "DATE_ISO": "2026-12-15",
+  "DATE": "Tuesday, December 15",
+  "UPDATED": "Updated Tue Dec 15, 4:37 AM MT",
+  "FUN_NOTE": "🧦 Charlie: found one sock. Declared it a trophy.",
   "WEATHER": {
-    "high": "33°",
-    "low": "20°",
-    "sky": "Light snow early, clearing later",
-    "precip": "Light snow, about 1/2 inch",
-    "wind": "Light, 2 to 6 mph",
+    "high": "37°",
+    "low": "26°",
+    "sky": "Partly cloudy, chilly",
+    "precip": "Mostly dry, slight chance of flurries",
+    "wind": "Light, 1 to 7 mph",
     "dress": "Carmella: snow boots, warm coat, hat & mittens\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 10,
-      "end": 10.75,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 11,
-      "end": 12,
+      "start": 12.5,
+      "end": 14,
       "title": "Steve busy (work)"
     },
     {
       "start": 14,
       "end": 17,
-      "title": "Olivia (sitter)"
+      "title": "Date ❤️"
     },
     {
-      "start": 15,
-      "end": 15.5,
-      "title": "Steve busy (work)"
+      "start": 14,
+      "end": 17,
+      "title": "Carmella & Genevieve with Gaga"
     }
   ],
   "CHECKLISTS": [
@@ -42,16 +37,11 @@
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
         "Steve: Pulsetto 2x",
-        "Take the trash out (pickup is Tuesday)"
-      ]
-    },
-    {
-      "title": "For Olivia: Carmella, 2 to 5 PM",
-      "items": [
-        "Carmella's nap/quiet time as usual",
-        "Snacks and water for Carmella",
-        "Carmella potty reminders",
-        "Text Jordan with any questions"
+        "Clean out the car",
+        "Put poop bags in the car",
+        "Order a bassinet for Florida",
+        "Finish cleaning the bathtub jets",
+        "Clean the brush roll on the Matic"
       ]
     }
   ],
@@ -74,10 +64,6 @@
     }
   ],
   "COMING_UP": [
-    {
-      "lead": "Tue",
-      "title": "Carmella with Gaga, 3:00 to 5:00 PM"
-    },
     {
       "lead": "Thu",
       "title": "Carmella's Ballet Showcase, 10:20 AM"
