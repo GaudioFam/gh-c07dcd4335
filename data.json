@@ -1,33 +1,38 @@
 {
-  "DATE_ISO": "2026-12-15",
-  "DATE": "Tuesday, December 15",
-  "UPDATED": "Updated Tue Dec 15, 4:37 AM MT",
-  "FUN_NOTE": "🧦 Charlie: found one sock. Declared it a trophy.",
+  "DATE_ISO": "2026-12-16",
+  "DATE": "Wednesday, December 16",
+  "UPDATED": "Updated Wed Dec 16, 4:43 AM MT",
+  "FUN_NOTE": "🎄 9 days until Christmas. The tree is getting excited!",
   "WEATHER": {
-    "high": "37°",
-    "low": "26°",
-    "sky": "Partly cloudy, chilly",
-    "precip": "Mostly dry, slight chance of flurries",
-    "wind": "Light, 1 to 7 mph",
-    "dress": "Carmella: snow boots, warm coat, hat & mittens\nGenevieve: warm layers, hat & cozy blanket"
+    "high": "38°",
+    "low": "20°",
+    "sky": "Sunny, chilly morning",
+    "precip": "None expected",
+    "wind": "Light, 0 to 3 mph",
+    "dress": "Carmella: warm coat, hat, mittens & snow boots\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 12.5,
-      "end": 14,
+      "start": 8.5,
+      "end": 9.5,
       "title": "Steve busy (work)"
     },
     {
-      "start": 14,
-      "end": 17,
-      "title": "Date ❤️"
+      "start": 9.75,
+      "end": 10.25,
+      "title": "Steve busy (work)"
     },
     {
-      "start": 14,
-      "end": 17,
-      "title": "Carmella & Genevieve with Gaga"
+      "start": 10.3333,
+      "end": 12.3333,
+      "title": "Bible study"
+    },
+    {
+      "start": 13.75,
+      "end": 14.75,
+      "title": "Steve busy (work)"
     }
   ],
   "CHECKLISTS": [
@@ -41,7 +46,19 @@
         "Put poop bags in the car",
         "Order a bassinet for Florida",
         "Finish cleaning the bathtub jets",
-        "Clean the brush roll on the Matic"
+        "Clean the brush roll on the Matic",
+        "Laundry day"
+      ]
+    },
+    {
+      "title": "Bible study, leave at 10:00 AM",
+      "items": [
+        "Carmella sits on the potty",
+        "Snacks for Carmella",
+        "Jordan's Bible study notes",
+        "Change of clothes for both girls",
+        "Genevieve's carrier",
+        "Weather-appropriate clothes"
       ]
     }
   ],
@@ -66,7 +83,19 @@
   "COMING_UP": [
     {
       "lead": "Thu",
+      "title": "Cleaners (Flor & Maholi), 9:30 AM"
+    },
+    {
+      "lead": "Thu",
       "title": "Carmella's Ballet Showcase, 10:20 AM"
+    },
+    {
+      "lead": "Sat",
+      "title": "Utah Symphony: Here Comes Santa Claus, 11 AM"
+    },
+    {
+      "lead": "Sat",
+      "title": "Christmas party at Gaga's, 5:00 PM"
     }
   ],
   "GUESTS": []
