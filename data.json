@@ -1,38 +1,38 @@
 {
-  "DATE_ISO": "2026-12-16",
-  "DATE": "Wednesday, December 16",
-  "UPDATED": "Updated Wed Dec 16, 4:43 AM MT",
-  "FUN_NOTE": "🎄 9 days until Christmas. The tree is getting excited!",
+  "DATE_ISO": "2026-12-17",
+  "DATE": "Thursday, December 17",
+  "UPDATED": "Updated Thu Dec 17, 4:45 AM MT",
+  "FUN_NOTE": "🩰 Carmella's big showcase today. Cue the tiny twirls!",
   "WEATHER": {
-    "high": "38°",
-    "low": "20°",
-    "sky": "Sunny, chilly morning",
+    "high": "42°",
+    "low": "26°",
+    "sky": "Mostly sunny, chilly morning",
     "precip": "None expected",
-    "wind": "Light, 0 to 3 mph",
+    "wind": "Light, 0 to 2 mph",
     "dress": "Carmella: warm coat, hat, mittens & snow boots\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 8.5,
-      "end": 9.5,
+      "start": 8,
+      "end": 8.5,
       "title": "Steve busy (work)"
     },
     {
-      "start": 9.75,
-      "end": 10.25,
-      "title": "Steve busy (work)"
+      "start": 9.5,
+      "end": 11.5,
+      "title": "Cleaners (Flor & Maholi)"
     },
     {
       "start": 10.3333,
-      "end": 12.3333,
-      "title": "Bible study"
+      "end": 11.3333,
+      "title": "Carmella Ballet Showcase 🩰"
     },
     {
-      "start": 13.75,
-      "end": 14.75,
-      "title": "Steve busy (work)"
+      "start": 17.5,
+      "end": 19.5,
+      "title": "Snowed Inn sleigh ride & dinner"
     }
   ],
   "CHECKLISTS": [
@@ -42,22 +42,23 @@
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
         "Steve: Pulsetto 2x",
-        "Clean out the car",
-        "Put poop bags in the car",
+        "Clean out the car & put poop bags in it",
         "Order a bassinet for Florida",
         "Finish cleaning the bathtub jets",
         "Clean the brush roll on the Matic",
-        "Laundry day"
+        "Strip the sheets",
+        "Set out the laundry",
+        "Pick up the toys"
       ]
     },
     {
-      "title": "Bible study, leave at 10:00 AM",
+      "title": "Ballet showcase, leave at 10:00 AM",
       "items": [
         "Carmella sits on the potty",
-        "Snacks for Carmella",
-        "Jordan's Bible study notes",
-        "Change of clothes for both girls",
+        "Showcase attire, ballet shoes, hair & makeup",
+        "Water and a snack",
         "Genevieve's carrier",
+        "Change of clothes for Carmella",
         "Weather-appropriate clothes"
       ]
     }
@@ -81,14 +82,6 @@
     }
   ],
   "COMING_UP": [
-    {
-      "lead": "Thu",
-      "title": "Cleaners (Flor & Maholi), 9:30 AM"
-    },
-    {
-      "lead": "Thu",
-      "title": "Carmella's Ballet Showcase, 10:20 AM"
-    },
     {
       "lead": "Sat",
       "title": "Utah Symphony: Here Comes Santa Claus, 11 AM"
