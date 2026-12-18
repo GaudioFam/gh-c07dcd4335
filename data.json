@@ -1,40 +1,19 @@
 {
-  "DATE_ISO": "2026-12-17",
-  "DATE": "Thursday, December 17",
-  "UPDATED": "Updated Thu Dec 17, 4:45 AM MT",
-  "FUN_NOTE": "🩰 Carmella's big showcase today. Cue the tiny twirls!",
+  "DATE_ISO": "2026-12-18",
+  "DATE": "Friday, December 18",
+  "UPDATED": "Updated Fri Dec 18, 4:43 AM MT",
+  "FUN_NOTE": "🐶 Charlie & Asher: belly rubs are on the schedule!",
   "WEATHER": {
-    "high": "42°",
-    "low": "26°",
+    "high": "45°",
+    "low": "29°",
     "sky": "Mostly sunny, chilly morning",
     "precip": "None expected",
-    "wind": "Light, 0 to 2 mph",
+    "wind": "Light, 0 to 3 mph",
     "dress": "Carmella: warm coat, hat, mittens & snow boots\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
-  "EVENTS": [
-    {
-      "start": 8,
-      "end": 8.5,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 9.5,
-      "end": 11.5,
-      "title": "Cleaners (Flor & Maholi)"
-    },
-    {
-      "start": 10.3333,
-      "end": 11.3333,
-      "title": "Carmella Ballet Showcase 🩰"
-    },
-    {
-      "start": 17.5,
-      "end": 19.5,
-      "title": "Snowed Inn sleigh ride & dinner"
-    }
-  ],
+  "EVENTS": [],
   "CHECKLISTS": [
     {
       "title": "Today's chores",
@@ -46,20 +25,7 @@
         "Order a bassinet for Florida",
         "Finish cleaning the bathtub jets",
         "Clean the brush roll on the Matic",
-        "Strip the sheets",
-        "Set out the laundry",
-        "Pick up the toys"
-      ]
-    },
-    {
-      "title": "Ballet showcase, leave at 10:00 AM",
-      "items": [
-        "Carmella sits on the potty",
-        "Showcase attire, ballet shoes, hair & makeup",
-        "Water and a snack",
-        "Genevieve's carrier",
-        "Change of clothes for Carmella",
-        "Weather-appropriate clothes"
+        "Place grocery order for Alejandra & weekend"
       ]
     }
   ],
