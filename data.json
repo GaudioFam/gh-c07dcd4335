@@ -1,19 +1,30 @@
 {
-  "DATE_ISO": "2026-12-18",
-  "DATE": "Friday, December 18",
-  "UPDATED": "Updated Fri Dec 18, 4:43 AM MT",
-  "FUN_NOTE": "🐶 Charlie & Asher: belly rubs are on the schedule!",
+  "DATE_ISO": "2026-12-19",
+  "DATE": "Saturday, December 19",
+  "UPDATED": "Updated Sat Dec 19, 4:43 AM MT",
+  "FUN_NOTE": "🎅 Santa's coming to the symphony, then party at Gaga's!",
   "WEATHER": {
-    "high": "45°",
-    "low": "29°",
+    "high": "52°",
+    "low": "35°",
     "sky": "Mostly sunny, chilly morning",
     "precip": "None expected",
-    "wind": "Light, 0 to 3 mph",
-    "dress": "Carmella: warm coat, hat, mittens & snow boots\nGenevieve: warm layers, hat & cozy blanket"
+    "wind": "Light, 2 to 6 mph",
+    "dress": "Carmella: warm coat, hat & mittens for the concert\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
-  "EVENTS": [],
+  "EVENTS": [
+    {
+      "start": 11,
+      "end": 12,
+      "title": "🎅 Utah Symphony: Here Comes Santa Claus!"
+    },
+    {
+      "start": 17,
+      "end": 19,
+      "title": "Christmas party at Gaga's 🎄"
+    }
+  ],
   "CHECKLISTS": [
     {
       "title": "Today's chores",
@@ -24,8 +35,7 @@
         "Clean out the car & put poop bags in it",
         "Order a bassinet for Florida",
         "Finish cleaning the bathtub jets",
-        "Clean the brush roll on the Matic",
-        "Place grocery order for Alejandra & weekend"
+        "Clean the brush roll on the Matic"
       ]
     }
   ],
@@ -49,12 +59,8 @@
   ],
   "COMING_UP": [
     {
-      "lead": "Sat",
-      "title": "Utah Symphony: Here Comes Santa Claus, 11 AM"
-    },
-    {
-      "lead": "Sat",
-      "title": "Christmas party at Gaga's, 5:00 PM"
+      "lead": "Tue",
+      "title": "Flight to Fort Myers (Florida trip), 9:40 AM"
     }
   ],
   "GUESTS": []
