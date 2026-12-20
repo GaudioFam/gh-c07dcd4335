@@ -1,28 +1,28 @@
 {
-  "DATE_ISO": "2026-12-19",
-  "DATE": "Saturday, December 19",
-  "UPDATED": "Updated Sat Dec 19, 4:43 AM MT",
-  "FUN_NOTE": "🎅 Santa's coming to the symphony, then party at Gaga's!",
+  "DATE_ISO": "2026-12-20",
+  "DATE": "Sunday, December 20",
+  "UPDATED": "Updated Sun Dec 20, 4:40 AM MT",
+  "FUN_NOTE": "🎄 5 sleeps till Christmas! Count on your toes.",
   "WEATHER": {
-    "high": "52°",
+    "high": "55°",
     "low": "35°",
-    "sky": "Mostly sunny, chilly morning",
-    "precip": "None expected",
-    "wind": "Light, 2 to 6 mph",
-    "dress": "Carmella: warm coat, hat & mittens for the concert\nGenevieve: warm layers, hat & cozy blanket"
+    "sky": "Mostly cloudy, chilly morning",
+    "precip": "None today; rain & snow late tonight",
+    "wind": "Breezy, 8 to 14 mph",
+    "dress": "Carmella: warm coat, hat & mittens for Park City church\nGenevieve: warm layers, hat & blanket for the chilly ride"
   },
   "DAY_START": 8,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 11,
-      "end": 12,
-      "title": "🎅 Utah Symphony: Here Comes Santa Claus!"
+      "start": 9.5,
+      "end": 11,
+      "title": "Church"
     },
     {
-      "start": 17,
-      "end": 19,
-      "title": "Christmas party at Gaga's 🎄"
+      "start": 12,
+      "end": 12.25,
+      "title": "Steve busy (work)"
     }
   ],
   "CHECKLISTS": [
@@ -35,7 +35,19 @@
         "Clean out the car & put poop bags in it",
         "Order a bassinet for Florida",
         "Finish cleaning the bathtub jets",
-        "Clean the brush roll on the Matic"
+        "Clean the brush roll on the Matic",
+        "Take the meats out for Alejandra"
+      ]
+    },
+    {
+      "title": "Church in Park City, leave 9:00 AM",
+      "items": [
+        "Carmella sits on the potty",
+        "Car snacks",
+        "Change of clothes for both girls",
+        "Genevieve's carrier",
+        "A blanket",
+        "Warmer clothes"
       ]
     }
   ],
