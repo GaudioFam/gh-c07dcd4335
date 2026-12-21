@@ -1,7 +1,7 @@
 {
   "DATE_ISO": "2026-12-21",
   "DATE": "Monday, December 21",
-  "UPDATED": "Updated Mon Dec 21, 7:25 AM MT",
+  "UPDATED": "Updated Mon Dec 21, 7:38 AM MT",
   "FUN_NOTE": "🎄 Merry Christmas, Maddie! Thanks for watching Charlie & Asher. 🐶",
   "WEATHER": {
     "high": "44°",
@@ -15,6 +15,14 @@
   "DAY_END": 22,
   "EVENTS": [],
   "CHECKLISTS": [
+    {
+      "title": "🐶 Dog food: switched to kibble!",
+      "items": [
+        "Kibble now, not Freshpet",
+        "Charlie: 3 scoops of kibble",
+        "Asher: 1 scoop of kibble"
+      ]
+    },
     {
       "title": "House notes for Maddie",
       "items": [
