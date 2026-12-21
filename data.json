@@ -1,30 +1,19 @@
 {
-  "DATE_ISO": "2026-12-20",
-  "DATE": "Sunday, December 20",
-  "UPDATED": "Updated Sun Dec 20, 11:52 AM MT",
-  "FUN_NOTE": "🎄 5 sleeps till Christmas! Count on your toes.",
+  "DATE_ISO": "2026-12-21",
+  "DATE": "Monday, December 21",
+  "UPDATED": "Updated Mon Dec 21, 4:55 AM MT",
+  "FUN_NOTE": "❄️ Snow day! Carmella, grab your tiniest mittens.",
   "WEATHER": {
-    "high": "55°",
-    "low": "35°",
-    "sky": "Mostly cloudy, chilly morning",
-    "precip": "None today; rain & snow late tonight",
-    "wind": "Breezy, 8 to 14 mph",
-    "dress": "Carmella: warm coat, hat & mittens for Park City church\nGenevieve: warm layers, hat & blanket for the chilly ride"
+    "high": "44°",
+    "low": "21°",
+    "sky": "Snow, cloudy & cold",
+    "precip": "Snow before 5 PM, 1 to 3 inches",
+    "wind": "Gusty, N 2 to 20 mph, gusts to 40",
+    "dress": "Carmella: snow boots, warm coat, hat & mittens\nGenevieve: warm bunting or snowsuit, hat & blanket"
   },
   "DAY_START": 8,
   "DAY_END": 22,
-  "EVENTS": [
-    {
-      "start": 9.5,
-      "end": 11,
-      "title": "Church"
-    },
-    {
-      "start": 12,
-      "end": 12.25,
-      "title": "Steve busy (work)"
-    }
-  ],
+  "EVENTS": [],
   "CHECKLISTS": [
     {
       "title": "Today's chores",
@@ -32,18 +21,7 @@
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
         "Finish cleaning the bathtub jets",
-        "Take the meats out for Alejandra"
-      ]
-    },
-    {
-      "title": "Church in Park City, leave 9:00 AM",
-      "items": [
-        "Carmella sits on the potty",
-        "Car snacks",
-        "Change of clothes for both girls",
-        "Genevieve's carrier",
-        "A blanket",
-        "Warmer clothes"
+        "Take the trash out (pickup Tue)"
       ]
     }
   ],
@@ -69,6 +47,14 @@
     {
       "lead": "Tue",
       "title": "Flight to Fort Myers (Florida trip), 9:40 AM"
+    },
+    {
+      "lead": "Tue",
+      "title": "Venice, FL with Dad & Linda"
+    },
+    {
+      "lead": "Thu",
+      "title": "Christmas in Marco Island"
     }
   ],
   "GUESTS": []
