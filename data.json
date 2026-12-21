@@ -1,7 +1,7 @@
 {
   "DATE_ISO": "2026-12-21",
   "DATE": "Monday, December 21",
-  "UPDATED": "Updated Mon Dec 21, 7:38 AM MT",
+  "UPDATED": "Updated Mon Dec 21, 7:45 AM MT",
   "FUN_NOTE": "🎄 Merry Christmas, Maddie! Thanks for watching Charlie & Asher. 🐶",
   "WEATHER": {
     "high": "44°",
@@ -9,7 +9,7 @@
     "sky": "Snow, cloudy & cold",
     "precip": "Snow before 5 PM, 1 to 3 inches",
     "wind": "Gusty, N 2 to 20 mph, gusts to 40",
-    "dress": "Carmella: snow boots, warm coat, hat & mittens\nGenevieve: warm bunting or snowsuit, hat & blanket"
+    "dress": ""
   },
   "DAY_START": 8,
   "DAY_END": 22,
@@ -38,14 +38,14 @@
       "title": "(703) 674-7130"
     },
     {
+      "lead": "Neighbor",
+      "title": "Marsha (across the street)",
+      "detail": "(801) 783-6389"
+    },
+    {
       "lead": "Our vet",
       "title": "Hillside Vet",
       "detail": "(801) 943-2154 · 7054 S 2300 E, Cottonwood Heights"
-    },
-    {
-      "lead": "24/7 ER",
-      "title": "VCA Cottonwood",
-      "detail": "(801) 278-0505 · emergency, open 24 hrs"
     }
   ],
   "COMING_UP": [
@@ -73,5 +73,6 @@
       "to": "2026-12-28",
       "note": "Merry Christmas, Maddie! Thanks for watching Charlie & Asher!"
     }
-  ]
+  ],
+  "TODOS_TITLE": "📞 Emergency contacts"
 }

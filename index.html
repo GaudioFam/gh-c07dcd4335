@@ -10,6 +10,7 @@
 html{font-size:var(--fs)}html,body{height:100%}
 body{margin:0;background:#FFF9F2;color:var(--ink);font-family:ui-rounded,'SF Pro Rounded','Nunito',system-ui;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));display:flex;flex-direction:column;overflow:hidden;line-height:1.25}
 .card{border-radius:22px;padding:.5rem .8rem;box-shadow:0 3px 0 rgba(59,42,32,.07);min-height:0}
+.top.nodress{grid-template-columns:1.2fr 1fr}
 .top{display:grid;grid-template-columns:1.35fr 1.1fr 1.5fr;gap:12px;margin-bottom:12px;flex:none}
 .main{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:12px;flex:1;min-height:0}.col{display:flex;flex-direction:column;gap:12px;min-height:0}.col>.card{flex:1 1 auto;overflow:auto}
 h2{margin:0 0 .3rem;font-size:1.2rem}.soft{color:var(--soft)}.greet{background:linear-gradient(135deg,#FFD9B8,#FFE8D6 60%,#FFF1C7)}
@@ -40,8 +41,8 @@ ul{list-style:none;margin:0;padding:0}li{margin:.28rem 0;display:flex;gap:.45rem
 .tg .tgday{font-size:1rem;line-height:1.3;display:flex;gap:.4rem;align-items:flex-start}
 .tg .tgpill{background:#fff;border-radius:999px;padding:1px .5rem;font-size:1rem;font-weight:800;flex:none;white-space:nowrap;margin-top:.05rem;color:#C99A06}
 .tg .later{font-size:1rem;line-height:1.3;margin-top:.2rem}
-@media(max-width:960px){body{overflow:auto;height:auto}.top{grid-template-columns:1fr 1fr}.greet{grid-column:1/-1}.main{grid-template-columns:1fr 1fr}.main>.col:first-child{grid-column:1/-1}.tl{min-height:420px}}
-@media(max-width:600px){.top,.main{grid-template-columns:1fr}.tg .tggrid{grid-template-columns:1fr}.tg{max-height:none}}
+@media(max-width:960px){body{overflow:auto;height:auto}.top,.top.nodress{grid-template-columns:1fr 1fr}.greet{grid-column:1/-1}.main{grid-template-columns:1fr 1fr}.main>.col:first-child{grid-column:1/-1}.tl{min-height:420px}}
+@media(max-width:600px){.top,.top.nodress,.main{grid-template-columns:1fr}.tg .tggrid{grid-template-columns:1fr}.tg{max-height:none}}
 #recipe{display:none;position:fixed;inset:0;z-index:50;background:#FFF9F2;overflow:auto;padding:max(18px,env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) 30px max(22px,env(safe-area-inset-left));font-size:30px;line-height:1.35}
 #recipe h1{margin:0 0 .3rem;font-size:46px;font-weight:900}#recipe .rnote{color:var(--soft);font-size:24px;margin-bottom:.6rem}
 #recipe .rgrid{display:grid;grid-template-columns:1fr 1.25fr;gap:24px}#recipe .rcard{background:#FFE8D6;border-radius:22px;padding:14px 20px}#recipe .rcard.s{background:#E6F4EA}
@@ -58,11 +59,11 @@ ul{list-style:none;margin:0;padding:0}li{margin:.28rem 0;display:flex;gap:.45rem
 <div class="top">
 <div class="card greet"><div class="g1" id="greet"></div><div class="soft" id="season"></div><div class="date" id="date"></div><div id="fun"></div><div class="stamp"><span id="upd"></span> <span id="off"></span></div></div>
 <div class="card wx"><div class="e" id="wxe"></div><div><div class="hl" id="hl"></div><div id="sky"></div><div class="soft sm" id="pw"></div></div></div>
-<div class="card dress"><h2>👗 Dress the girls</h2><div id="dress"></div></div></div>
+<div class="card dress" id="dresscard"><h2>👗 Dress the girls</h2><div id="dress"></div></div></div>
 <div class="card tg" id="tg"></div>
 <div class="main"><div class="col"><div class="card sched"><h2>📅 Today</h2><div class="tl" id="tl"></div></div></div>
 <div class="col" id="checks"></div>
-<div class="col"><div class="card" style="background:#E6F4EA"><h2>✅ To-dos</h2><ul id="todos"></ul></div><div class="card" style="background:#E8E6FA"><h2>🔜 Coming up</h2><ul id="coming"></ul></div></div></div>
+<div class="col"><div class="card" style="background:#E6F4EA"><h2 id="todosh">✅ To-dos</h2><ul id="todos"></ul></div><div class="card" style="background:#E8E6FA"><h2>🔜 Coming up</h2><ul id="coming"></ul></div></div></div>
 <div class="foot">🏡 Gaudio Home · new each morning 💛</div>
 <script>
 const CARDS=["#FFE8D6","#E6F4EA","#FFF4C9","#E8E6FA","#FDE2E4","#DFF1F7"],ACC=["#E07A3F","#3F9E6B","#C99A06","#6B5BD6","#D9536A","#2F8FB3"];
@@ -140,7 +141,7 @@ function fit(){if(innerWidth<=960){document.documentElement.style.setProperty('-
  document.querySelectorAll('.ev:not(.one) .t').forEach(t=>{const lh=parseFloat(getComputedStyle(t).lineHeight)||16;t.style.webkitLineClamp=Math.max(1,Math.floor((t.parentElement.clientHeight-4)/lh))})}
 addEventListener('resize',()=>D&&fit());
 function render(){const d=D;$('date').textContent=d.DATE;$('fun').textContent=d.FUN_NOTE;$('upd').textContent=d.UPDATED;const w=d.WEATHER;
- $('wxe').textContent=sky(w.sky);$('hl').innerHTML=esc(w.high)+' <span class="soft lo">/ '+esc(w.low)+'</span>';$('sky').textContent=w.sky;$('pw').textContent='💧 '+w.precip+' · 💨 '+w.wind;$('dress').textContent=w.dress;
+ $('wxe').textContent=sky(w.sky);$('hl').innerHTML=esc(w.high)+' <span class="soft lo">/ '+esc(w.low)+'</span>';$('sky').textContent=w.sky;$('pw').textContent='💧 '+w.precip+' · 💨 '+w.wind;$('dress').textContent=w.dress;const nd=!String(w.dress||'').trim();$('dresscard').style.display=nd?'none':'';document.querySelector('.top').classList.toggle('nodress',nd);$('todosh').textContent=d.TODOS_TITLE||'✅ To-dos';
  const S=d.DAY_START,E=d.DAY_END,pct=h=>(h-S)/(E-S)*100;let h='';for(let i=S;i<=E;i++)h+=`<div class="hr" style="top:${pct(i)}%"><span>${(i%12||12)+(i<12?'a':'p')}</span></div>`;
  const ev=[...d.EVENTS].sort((a,b)=>a.start-b.start),lanes=[];ev.forEach(e=>{let l=lanes.findIndex(x=>x<=e.start);if(l<0){l=lanes.length;lanes.push(0)}lanes[l]=e.end;e._l=l});
  ev.forEach((e,i)=>{const n=ev.filter(o=>o.start<e.end&&o.end>e.start).reduce((m,o)=>Math.max(m,o._l+1),1),c=i%6;
