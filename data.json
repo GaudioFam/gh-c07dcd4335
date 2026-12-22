@@ -1,14 +1,14 @@
 {
-  "DATE_ISO": "2026-12-21",
-  "DATE": "Monday, December 21",
-  "UPDATED": "Updated Mon Dec 21, 12:37 PM MT",
-  "FUN_NOTE": "🎄 Merry Christmas, Maddie! Thanks for watching Charlie & Asher. 🐶",
+  "DATE_ISO": "2026-12-22",
+  "DATE": "Tuesday, December 22",
+  "UPDATED": "Updated Tue Dec 22, 4:37 AM MT",
+  "FUN_NOTE": "🎄 Merry Christmas, Maddie! From Charlie & Asher.",
   "WEATHER": {
-    "high": "44°",
-    "low": "21°",
-    "sky": "Snow, cloudy & cold",
-    "precip": "Snow before 5 PM, 1 to 3 inches",
-    "wind": "Gusty, N 2 to 20 mph, gusts to 40",
+    "high": "31°",
+    "low": "13°",
+    "sky": "Snowy & cold",
+    "precip": "Snow, 3 to 5 inches possible",
+    "wind": "NW 0 to 7 mph",
     "dress": ""
   },
   "DAY_START": 8,
@@ -27,7 +27,6 @@
     {
       "title": "House notes for Maddie",
       "items": [
-        "Mon: take the trash out (pickup Tue)",
         "Tue: bring the trash cans back in",
         "Bring in the mail & any packages",
         "Mon 12/28: Alejandra dropping off food"
