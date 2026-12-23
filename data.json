@@ -1,14 +1,14 @@
 {
-  "DATE_ISO": "2026-12-22",
-  "DATE": "Tuesday, December 22",
-  "UPDATED": "Updated Tue Dec 22, 4:37 AM MT",
-  "FUN_NOTE": "🎄 Merry Christmas, Maddie! From Charlie & Asher.",
+  "DATE_ISO": "2026-12-23",
+  "DATE": "Wednesday, December 23",
+  "UPDATED": "Updated Wed Dec 23, 4:44 AM MT",
+  "FUN_NOTE": "🎄 Merry Christmas, Maddie! From two very happy dogs.",
   "WEATHER": {
-    "high": "31°",
-    "low": "13°",
-    "sky": "Snowy & cold",
-    "precip": "Snow, 3 to 5 inches possible",
-    "wind": "NW 0 to 7 mph",
+    "high": "26°",
+    "low": "12°",
+    "sky": "Mostly sunny & cold",
+    "precip": "Dry, little chance of snow",
+    "wind": "WNW 0 to 3 mph",
     "dress": ""
   },
   "DAY_START": 8,
@@ -27,7 +27,6 @@
     {
       "title": "House notes for Maddie",
       "items": [
-        "Tue: bring the trash cans back in",
         "Bring in the mail & any packages",
         "Mon 12/28: Alejandra dropping off food"
       ]
@@ -50,10 +49,6 @@
     }
   ],
   "COMING_UP": [
-    {
-      "lead": "Tue 12/22",
-      "title": "Fly to Florida, 9:40 AM"
-    },
     {
       "lead": "Dec 22–24",
       "title": "Venice, FL, Dad & Linda's"
