@@ -1,14 +1,14 @@
 {
-  "DATE_ISO": "2026-12-23",
-  "DATE": "Wednesday, December 23",
-  "UPDATED": "Updated Wed Dec 23, 4:44 AM MT",
-  "FUN_NOTE": "🎄 Merry Christmas, Maddie! From two very happy dogs.",
+  "DATE_ISO": "2026-12-24",
+  "DATE": "Thursday, December 24",
+  "UPDATED": "Updated Thu Dec 24, 4:36 AM MT",
+  "FUN_NOTE": "🎄 Merry Christmas Eve, Maddie, from Charlie & Asher!",
   "WEATHER": {
-    "high": "26°",
-    "low": "12°",
-    "sky": "Mostly sunny & cold",
+    "high": "38°",
+    "low": "13°",
+    "sky": "Mostly sunny",
     "precip": "Dry, little chance of snow",
-    "wind": "WNW 0 to 3 mph",
+    "wind": "SE around 5 mph",
     "dress": ""
   },
   "DAY_START": 8,
