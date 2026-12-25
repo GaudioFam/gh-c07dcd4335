@@ -1,13 +1,13 @@
 {
-  "DATE_ISO": "2026-12-24",
-  "DATE": "Thursday, December 24",
-  "UPDATED": "Updated Thu Dec 24, 4:36 AM MT",
-  "FUN_NOTE": "🎄 Merry Christmas Eve, Maddie, from Charlie & Asher!",
+  "DATE_ISO": "2026-12-25",
+  "DATE": "Friday, December 25",
+  "UPDATED": "Updated Fri Dec 25, 4:39 AM MT",
+  "FUN_NOTE": "🎄 Merry Christmas, Maddie! Love, Charlie & Asher",
   "WEATHER": {
-    "high": "38°",
-    "low": "13°",
-    "sky": "Mostly sunny",
-    "precip": "Dry, little chance of snow",
+    "high": "43°",
+    "low": "25°",
+    "sky": "Cloudy, chance of snow",
+    "precip": "Chance of light snow after 11 AM",
     "wind": "SE around 5 mph",
     "dress": ""
   },
@@ -49,10 +49,6 @@
     }
   ],
   "COMING_UP": [
-    {
-      "lead": "Dec 22–24",
-      "title": "Venice, FL, Dad & Linda's"
-    },
     {
       "lead": "Dec 24–28",
       "title": "Marco Island, JW Marriott"
