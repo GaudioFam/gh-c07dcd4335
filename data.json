@@ -1,14 +1,14 @@
 {
-  "DATE_ISO": "2026-12-25",
-  "DATE": "Friday, December 25",
-  "UPDATED": "Updated Fri Dec 25, 4:39 AM MT",
-  "FUN_NOTE": "🎄 Merry Christmas, Maddie! Love, Charlie & Asher",
+  "DATE_ISO": "2026-12-26",
+  "DATE": "Saturday, December 26",
+  "UPDATED": "Updated Sat Dec 26, 4:43 AM MT",
+  "FUN_NOTE": "🐶 Merry Christmas, Maddie! Hugs from Charlie & Asher",
   "WEATHER": {
-    "high": "43°",
+    "high": "44°",
     "low": "25°",
-    "sky": "Cloudy, chance of snow",
-    "precip": "Chance of light snow after 11 AM",
-    "wind": "SE around 5 mph",
+    "sky": "Mostly sunny",
+    "precip": "Chance of snow after 11 PM",
+    "wind": "ESE 2 to 7 mph",
     "dress": ""
   },
   "DAY_START": 8,
