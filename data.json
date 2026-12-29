@@ -1,70 +1,64 @@
 {
-  "DATE_ISO": "2026-12-28",
-  "DATE": "Monday, December 28",
-  "UPDATED": "Updated Mon Dec 28, 4:44 AM MT",
-  "FUN_NOTE": "🎄 Merry Christmas, Maddie! Thanks for a wonderful week.",
+  "DATE_ISO": "2026-12-29",
+  "DATE": "Tuesday, December 29",
+  "UPDATED": "Updated Tue Dec 29, 4:40 AM MT",
+  "FUN_NOTE": "🐶 Welcome home! Charlie saved you a tail-wag parade.",
   "WEATHER": {
-    "high": "50°",
-    "low": "28°",
-    "sky": "Partly sunny",
+    "high": "45°",
+    "low": "31°",
+    "sky": "Partly sunny, chilly morning",
     "precip": "None expected",
-    "wind": "ESE 1 to 6 mph",
-    "dress": ""
+    "wind": "SE to S, 5 to 8 mph",
+    "dress": "Carmella: warm coat, hat, mittens & warm boots\nGenevieve: warm layers, hat & cozy blanket"
   },
-  "DAY_START": 8,
+  "DAY_START": 7,
   "DAY_END": 22,
-  "EVENTS": [],
-  "CHECKLISTS": [
+  "EVENTS": [
     {
-      "title": "🐶 Dog food: switched to kibble!",
-      "items": [
-        "Kibble twice a day, not Freshpet",
-        "Charlie: 3 scoops, twice a day",
-        "Asher: 1 scoop, twice a day",
-        "Fresh bag of treats in the fridge"
-      ]
+      "start": 7,
+      "end": 7.5,
+      "title": "Steve busy (work)"
     },
     {
-      "title": "House notes for Maddie",
+      "start": 12.5,
+      "end": 13.5,
+      "title": "Steve busy (work)"
+    },
+    {
+      "start": 15,
+      "end": 17,
+      "title": "Carmella with Marsha"
+    }
+  ],
+  "CHECKLISTS": [
+    {
+      "title": "Today's chores",
       "items": [
-        "Bring in the mail & any packages",
-        "Mon 12/28: Alejandra dropping off food"
+        "Probiotics for Jordan & Steve",
+        "Steve: 10,000 steps",
+        "Finish cleaning the bathtub jets"
       ]
     }
   ],
   "TODOS": [
     {
-      "lead": "Steve",
-      "title": "(703) 674-7130"
+      "lead": "Soon",
+      "title": "Paint master bath"
     },
     {
-      "lead": "Neighbor",
-      "title": "Marsha (across the street)",
-      "detail": "(801) 783-6389"
+      "lead": "Soon",
+      "title": "Wallpaper Carmella's bedroom"
     },
     {
-      "lead": "Our vet",
-      "title": "Hillside Vet",
-      "detail": "(801) 943-2154 · 7054 S 2300 E, Cottonwood Heights"
+      "lead": "Soon",
+      "title": "Clean and cover outdoor furniture"
     }
   ],
   "COMING_UP": [
     {
-      "lead": "Dec 24–28",
-      "title": "Marco Island, JW Marriott"
-    },
-    {
-      "lead": "Mon 12/28",
-      "title": "Home: land SLC 7:59 PM"
+      "lead": "Wed",
+      "title": "Steve: Charlie & Asher grooming, 9:30 AM"
     }
   ],
-  "GUESTS": [
-    {
-      "name": "Maddie",
-      "from": "2026-12-21",
-      "to": "2026-12-28",
-      "note": "Merry Christmas, Maddie! Thanks for watching Charlie & Asher!"
-    }
-  ],
-  "TODOS_TITLE": "📞 Emergency contacts"
+  "GUESTS": []
 }
