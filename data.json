@@ -1,33 +1,28 @@
 {
-  "DATE_ISO": "2026-12-29",
-  "DATE": "Tuesday, December 29",
-  "UPDATED": "Updated Tue Dec 29, 4:40 AM MT",
-  "FUN_NOTE": "🐶 Welcome home! Charlie saved you a tail-wag parade.",
+  "DATE_ISO": "2026-12-30",
+  "DATE": "Wednesday, December 30",
+  "UPDATED": "Updated Wed Dec 30, 4:43 AM MT",
+  "FUN_NOTE": "🎆 2026 is calling: one last group hug, please!",
   "WEATHER": {
-    "high": "45°",
-    "low": "31°",
-    "sky": "Partly sunny, chilly morning",
-    "precip": "None expected",
-    "wind": "SE to S, 5 to 8 mph",
-    "dress": "Carmella: warm coat, hat, mittens & warm boots\nGenevieve: warm layers, hat & cozy blanket"
+    "high": "52°",
+    "low": "36°",
+    "sky": "Mostly cloudy and windy",
+    "precip": "20% rain by day; 40% tonight",
+    "wind": "SSE to S, 15 mph; gusts to 32 mph",
+    "dress": "Carmella: warm windproof jacket, hat & closed shoes\nGenevieve: warm layers, hat & cozy blanket"
   },
   "DAY_START": 7,
   "DAY_END": 22,
   "EVENTS": [
     {
-      "start": 7,
-      "end": 7.5,
-      "title": "Steve busy (work)"
+      "start": 9.5,
+      "end": 10.5,
+      "title": "Steve: Charlie & Asher grooming"
     },
     {
-      "start": 12.5,
-      "end": 13.5,
-      "title": "Steve busy (work)"
-    },
-    {
-      "start": 15,
-      "end": 17,
-      "title": "Carmella with Marsha"
+      "start": 10.3333,
+      "end": 12.3333,
+      "title": "Bible study"
     }
   ],
   "CHECKLISTS": [
@@ -36,7 +31,19 @@
       "items": [
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
-        "Finish cleaning the bathtub jets"
+        "Finish cleaning the bathtub jets",
+        "Laundry day"
+      ]
+    },
+    {
+      "title": "Bible study, leave at 10:00 AM",
+      "items": [
+        "Carmella sits on the potty",
+        "Snacks for Carmella",
+        "Jordan's Bible study notes",
+        "Change of clothes for both girls",
+        "Genevieve's carrier",
+        "Weather-appropriate clothes"
       ]
     }
   ],
@@ -56,12 +63,8 @@
   ],
   "COMING_UP": [
     {
-      "lead": "Wed",
-      "title": "Steve: Charlie & Asher grooming, 9:30 AM"
-    },
-    {
-      "lead": "Wed",
-      "title": "Bible study, 10:20 AM"
+      "lead": "Thu",
+      "title": "Carmella ballet, 10:20 AM"
     }
   ],
   "GUESTS": []
