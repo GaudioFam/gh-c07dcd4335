@@ -1,14 +1,14 @@
 {
-  "DATE_ISO": "2027-01-01",
-  "DATE": "Friday, January 1",
-  "UPDATED": "Updated Fri Jan 1, 4:45 AM MT",
-  "FUN_NOTE": "🎈 New year, same tiny bosses. Happy 2027!",
+  "DATE_ISO": "2027-01-02",
+  "DATE": "Saturday, January 2",
+  "UPDATED": "Updated Sat Jan 2, 4:45 AM MT",
+  "FUN_NOTE": "❄️ Saturday: officially approved for blanket forts!",
   "WEATHER": {
-    "high": "53°",
-    "low": "39°",
-    "sky": "Early rain and snow, then mostly cloudy",
-    "precip": "60% by day; 40% late tonight",
-    "wind": "SSE to SE, 3 to 9 mph",
+    "high": "47°",
+    "low": "25°",
+    "sky": "Cloudy; rain, then rain and snow",
+    "precip": "100% by day; 80% tonight",
+    "wind": "S 5 to 8 mph by day; SW 0 to 8 tonight",
     "dress": "Carmella: warm coat, hat, mittens & rain boots\nGenevieve: warm layers, hat & rain cover"
   },
   "DAY_START": 7,
@@ -20,8 +20,7 @@
       "items": [
         "Probiotics for Jordan & Steve",
         "Steve: 10,000 steps",
-        "Finish cleaning the bathtub jets",
-        "Place grocery order for Alejandra & weekend"
+        "Finish cleaning the bathtub jets"
       ]
     }
   ],
